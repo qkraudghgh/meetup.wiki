@@ -1,0 +1,59 @@
+# API
+
+- ## [list] /
+  - Request
+    - GET
+      - [required] start: xxxx-xx-xx
+      - [required] end: xxxx-xx-xx
+  - Response
+    - title
+    - author
+    - start
+    - duration
+    - num_of_participants
+- ## [create] /
+  - Request
+    - POST
+      - [required] name
+      - [required] author
+      - [required] start
+      - [required] description
+      - [required] place_lat
+      - [required] place_lng
+      - [required] place_title
+      - [required] duration
+- ## [detail] /\<id:int\>
+  - Request
+    - GET
+  - Response
+    - name
+    - author
+    - start
+    - description
+    - place_lat
+    - place_lng
+    - place_title
+    - duration
+    - num_of_participants
+    - participant_list
+- ## [update] /\<id:int\>
+  - Request
+    - PUT
+      - [required] name
+      - [required] author
+      - [required] start
+      - [required] description
+      - [required] place_lat
+      - [required] place_lng
+      - [required] place_title
+      - [required] duration
+- ## [list] /\<id:int\>/comments
+  - Request
+    - GET
+  - Response
+    - comment_list
+- ## [create] /\<id:int\>/comments
+  - Request
+    - POST
+      - [required] author
+      - [required] content
