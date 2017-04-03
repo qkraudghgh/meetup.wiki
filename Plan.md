@@ -1,0 +1,40 @@
+Features
+
+Main
+
+- 캘린더 형태로 날짜별로 현재 밋업 리스트 다 보여주기
+- 이벤트 요약 보기
+- 로그인 / 로그아웃
+
+Create
+
+- 이벤트 생성
+- 좌표 검색 및 변환
+
+Detail
+
+- 이벤트 상세내용 보여주기
+  - 이벤트 상세내용
+  - 참석자 명단
+  - 구글맵으로 장소 표시
+  - 참석 및 불참
+- 댓글
+  - 리스트
+  - 작성
+
+Architecture
+
+
+
+Dependencies
+
+Frontend
+
+- Angular Calendar : https://github.com/mattlewis92/angular-calendar
+- Angular Material2 : https://material.angular.io/
+
+Backend API
+
+- RESTful API : https://github.com/emicklei/go-restful
+- OAuth2 : https://github.com/golang/oauth2
+- Slack Webhooks : https://api.slack.com/incoming-webhooks
