@@ -46,3 +46,4 @@
 > Integration이 없어지고 Slack App으로 통합됐습니다.
 
 * Slack App : [https://api.slack.com/slack-apps](https://api.slack.com/slack-apps)
+* Hubot : [https://hubot.github.com/](https://hubot.github.com/)
